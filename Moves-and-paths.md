@@ -9,6 +9,8 @@ camera's page, and none is kept from one flight to the next.
 | `circle the ship` | It goes slowly round the ship (**Circling** sets how fast, and which way) |
 | `drift and follow` | For space. It is left where it is, going on at the speed the ship had, as a camera on a second spacecraft would: it drifts along its own orbit, a burn takes the ship away from it, and it turns to follow |
 | `fly the path` | It flies through the points of the path set for the craft (below), in the time **Path takes** gives it |
+| `track from afar` | (Since 0.7.0.) It is put down on the ground kilometres from the ship, to the side of its way with the sun behind it, and follows it out through a long lens, as the trackers that film real launches do (below) |
+| `chase` | (Since 0.7.0.) It keeps station on the ship where it was when the move began, as a chase plane does, a moment behind every change of speed and way (below) |
 
 With **Zoom to keep the ship's size** on, a camera that stays or drifts draws its lens out as the ship
 gets further off, so that the ship stays the size it was in the picture (as far as a 2400 mm lens, which
@@ -22,6 +24,38 @@ high). The modifier and `Y` fly the path, and stop it.
 
 *`stay here and follow`: the camera was left 500 m from the pad with a 35 mm lens, and followed the launch
 from there.*
+
+## Track from afar
+
+Real launches are filmed by long-lens tracking cameras standing kilometres from the pad, panning and tilting to keep the
+rocket in the frame and zooming to keep its size. `track from afar` puts the camera so: **Tracker's distance** off (4 km as
+installed, 0.5 to 15 km), square to the ship's way over the ground (its nose's way on the pad), on the side where the sun is
+behind the camera, so that the ship is lit and the camera is not looking into the light. It stands on the ground there, ten
+metres up, and higher where the ground between rises (the line to the ship is cleared over twelve points along it, up to
+300 m over the ground), and the lens is drawn out as the ship goes: a third of the picture's height at the start, kept so,
+up to 2400 mm. It turns after the ship more closely the longer its lens, as a tracker's operator does.
+
+## The chase
+
+`chase` holds the camera at the place it had beside the ship when the move began, in the ship's own frame: along its way
+over the ground, up, and across. A spring holds it there that settles in about two seconds without overshooting, and the
+ship's own speeding up pushes it back (in the ship's frame the camera is a weight the ship pulls along): a burn leaves it
+behind for a moment, and it closes up again; a turn swings it wide. It looks at the ship's middle and is kept level with the
+horizon, as a chase plane's camera is, not rolled with the ship. To set the chase up, put the game's camera where the chase
+plane is to be, then choose the move.
+
+## Held by hand, and the roar
+
+**Hand-held**, 0 as installed (a tripod): from 0 to 1 the camera held in the hands, its picture wandering slowly and swaying
+with the breath, the more through a long lens, while a move holds it (staying, tracking, the chase, a path). Whatever it is
+set to, a camera near a launch shakes with the roar of every engine running within 6 km of it, once the sound has had time
+to get there (a second for every 340 m), as strongly as the roar is loud: the more thrust and the nearer, the more.
+
+## Pulling focus
+
+**A pull of focus takes** 1.2 s as installed: when what the focus is on changes (the modifier key and `F`, or on the page),
+the focus is pulled from the one to the other over that long, slowly at first, quickly through the middle and settling at
+the end, as a focus puller turns the ring. 0: at the **Focus speed**, as before 0.7.0.
 
 ## Drift and follow
 
@@ -92,6 +126,16 @@ camera stays beside it whichever way it turns.
 The path's clock is the player's, not the game's: a path is flown in the time it is given whether the
 game runs slow or fast (in time warp too). It stops while the game is paused.
 
+## Between moves (2026-10-18)
+
+When a move begins or ends (the camera left by the pad, sent back to the ship, set flying its path), the picture no longer
+jumps from one shot to the next unless asked to: the last picture of the move that ends is kept as the near camera
+finishes it (after the lens and the game's own effects, before any interface) and fades out over the next move's, a
+dissolve, or goes down to black and the next comes up out of it. The move itself changes one frame later, for the picture
+to be kept. The fade goes by the camera's own clock, so that in a film made frame by frame it lasts as long as it is set to.
+Tried in the game: left by the pad as a rocket climbed, then sent back to it; the pad's last picture, smoke and sun, faded
+over the rocket close by.
+
 ## In the cockpit
 
 In the cockpit the game holds the flight camera to the kerbal's eye itself. A move ends when the cockpit is
@@ -101,8 +145,11 @@ cannot be set or flown from inside.
 The lens itself does work there: it is put in front of the cockpit's own camera, so that the inside and
 the view through the windows go through it together. The cockpit's zoom is the focal length (a Mk1 pod's
 view is 60 degrees high, a 21 mm lens on full frame), and the focus finds the piece of the cockpit in the
-middle of the picture: the instrument panel 20 to 33 cm from the kerbal's eye, the window's frame at 16 cm.
-With nothing of the cockpit in the middle it focuses on what is seen outside (not tried: the game does not
-let the Mk1 pod's view turn far enough up to put the middle of the picture on its window).
+middle of the picture: the instrument panel 20 to 33 cm from the kerbal's eye. With nothing of the cockpit in
+the middle it focuses on what is seen outside. Until 2026-10-18 it did not: the cockpit's own invisible click-areas
+for moving its camera (to a window, to the kerbal's face) stand just in front of the eye and over the windows, and
+the focus took them for something seen, 16 to 20 cm off (the "window's frame" below was one). They are looked
+through now. Tried in the Aeris 4A's cockpit on the runway: looking out of the front window, the focus on the
+ground far ahead; turned 30 degrees, on the ground 937 m off; looking down, on the dashboard 0.9 m off.
 
 ![Looking up at the Mk1 pod's window at f/2: the focus found on the window's frame 16 cm from the kerbal's eye, and Kerbin outside soft, through the same lens](img/cine-cockpit.jpg)

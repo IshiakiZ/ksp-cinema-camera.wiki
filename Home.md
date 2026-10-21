@@ -7,6 +7,7 @@ front page.
 * [Settings](Settings): what each one does to the picture
 * [Moves and paths](Moves-and-paths): the camera left behind, drifting in space, circling, and flying a path
 * [The viewfinder](The-viewfinder), and its light meter
+* [Real cameras and LUTs](Real-cameras-and-LUTs): 39 real cameras' own screens and settings, log curves, LUTs, white balance, false colour
 * [How it works](How-it-works)
 * [Which systems it works on](Which-systems-it-works-on)
 * [Limits](Limits)
