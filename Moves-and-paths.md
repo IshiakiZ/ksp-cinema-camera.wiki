@@ -11,6 +11,8 @@ camera's page, and none is kept from one flight to the next.
 | `fly the path` | It flies through the points of the path set for the craft (below), in the time **Path takes** gives it |
 | `track from afar` | (Since 0.7.0.) It is put down on the ground kilometres from the ship, to the side of its way with the sun behind it, and follows it out through a long lens, as the trackers that film real launches do (below) |
 | `chase` | (Since 0.7.0.) It keeps station on the ship where it was when the move began, as a chase plane does, a moment behind every change of speed and way (below) |
+| `the ship and its target` | (Since 0.8.0.) It keeps behind the ship and to the side, looking past it at what it is making for, both in the picture: a docking port, another craft, a world, the pad (below) |
+| `on the ship` | (Since 0.8.0.) It is fixed to the part nearest it, where it is and looking the way it looks, as a camera bolted to the hull is (below) |
 
 With **Zoom to keep the ship's size** on, a camera that stays or drifts draws its lens out as the ship
 gets further off, so that the ship stays the size it was in the picture (as far as a 2400 mm lens, which
@@ -18,7 +20,7 @@ is what the cameras that follow real launches have). Set the focal length first:
 
 The modifier key (Option on a Mac, Alt elsewhere) and `T` leave the camera where it is and take it back:
 near the ground it stays fixed to the ground, in space it drifts (in orbit, or above the air going fast or
-high). The modifier and `Y` fly the path, and stop it.
+high). The modifier and `G` fly the path, and stop it.
 
 ![A launch followed by a camera left 500 m from the pad: 5, 10 and 18 seconds after ignition](img/camera-follow.jpg)
 
@@ -43,6 +45,43 @@ ship's own speeding up pushes it back (in the ship's frame the camera is a weigh
 behind for a moment, and it closes up again; a turn swings it wide. It looks at the ship's middle and is kept level with the
 horizon, as a chase plane's camera is, not rolled with the ship. To set the chase up, put the game's camera where the chase
 plane is to be, then choose the move.
+
+## The ship and its target (since 0.8.0)
+
+The shot of a docking, or of a dogfight: the ship near and low in the picture, what it is making for beyond it and high.
+`the ship and its target` frames the ship with the target set in the game (a craft, a docking port on one, or a world);
+with none set, the nearest other craft within 2.5 km (not what a ship drops, nor a flag); with none near, the space centre's
+launch pad within 30 km (once the ship is more than three of its lengths from it). The camera stands behind the ship from the
+target and is lifted above the line between them (towards the sky; with the target nearly straight below or above, the way it
+was last lifted, carried round with the line, so that it does not swing with the least drift; in space at first, towards the
+orbit's up) and swung
+35 degrees to the side the sun is on, so that the ship is lit as seen. It is so far back that the ship is a fifth of the
+picture high through the lens set (a small probe at its true size, at least 6 m off), and so far up that the ship and the
+target are two fifths of the picture apart; it looks between the two. A target so near that no height parts them that far
+(two ports a few metres apart) is seen from the side, both in the picture. A spring takes the camera to its place and keeps
+it there, settling in about three seconds without overshooting, so the ship turning, a new target or the target coming near
+swing it round smoothly; it is kept level with the horizon and two metres above the ground. When the target is reached (the
+ports latch and the two become one craft) and nothing else is near, the move ends and the game's camera is back.
+
+Tried (2026-10-24, the Mac): the Mun as the target from an 80 km orbit (behind Kerbin then, so the ship was framed against
+the night side), and a docking flown by the AI Bridge from 400 m, filmed every frame: the ship low on the right, the other
+craft beyond it high on the left as it closed to the port; no flicker, jumps or jitter (the motion tool); the move ended
+as the ports latched.
+
+## On the ship (since 0.8.0)
+
+A camera bolted to the hull, as real rockets carry them on their skirts and capsules at their windows: put the game's camera
+where it is to be (within 60 m of the part, looking the way it is to look), then choose `on the ship`. It is fixed to the
+part nearest it, in that part's own axes, and turns as the part turns; it shakes with the engines' roar as a camera on the
+hull would (the nearer the engines, the more). The look is the camera's: Cinema Camera's lens, its camera bodies and LUTs, and
+Natural Light's film look, not a filter. When its part comes away from the ship (a booster dropped), it goes on with the part,
+as the cameras on real boosters do, watching the ship fly on, until the part is gone, no longer loaded or 2.25 km from the ship
+flown; then the move ends and the game's camera is back. (Where Smooth Running is on it is placed as the cameras draw, from
+where its part is drawn then: on a booster going its own way, or a ship turning fast, it does not lag or judder.)
+
+Tried (2026-10-24 and 25, the Mac): fixed beside Kerbal X's side boosters on the pad and launched: the same view up the rocket's
+side at lift-off, 8, 20 and 27 seconds, the sky darkening as it climbed; with its booster dropped it went on with it, 343 m
+from the rocket at 34 s, clouds below; at 2.25 km off the game's camera took over, following the rocket.
 
 ## Held by hand, and the roar
 
@@ -97,7 +136,7 @@ under **Path**, with the camera put where each should be:
 1. Put the camera where the shot is to begin (with the mouse, the game's keys and the zoom, as ever) and
    press **Put a point here**.
 2. Move the camera to where it is to go next, and put another point. Up to twelve.
-3. Press **Fly it** (or choose `fly the path` as the camera move, or press the modifier and `Y`).
+3. Press **Fly it** (or choose `fly the path` as the camera move, or press the modifier and `G`).
 
 The camera goes through the points in order, the same time from each to the next, gathering speed over
 the first fifth of the path's time and slowing to a stop over the last fifth, as a camera on a crane or a

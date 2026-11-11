@@ -29,9 +29,11 @@ elsewhere), turn to **Cinema Camera** and switch it on.
   from beside the pad. `drift and follow` is the same in space: the camera goes on at the speed the ship
   had, as a camera on a second spacecraft would, and a burn takes the ship away from it. `circle the
   ship` takes it slowly round. `fly the path` flies a path of up to twelve points (place, aim, lens) put
-  on the camera's page, kept for each craft.
+  on the camera's page, kept for each craft. `the ship and its target` (0.8.0) keeps behind the ship and to
+  the side, looking past it at what it is making for, both in the picture: a docking, another craft, a world.
+  `on the ship` (0.8.0) fixes it to the part nearest it, as a camera bolted to the hull.
 * **Keys**, with Option (Alt) held: `C` the camera on and off, `V` the viewfinder, `F` what the focus is
-  on, `T` leaves the camera where it is and takes it back, `Y` flies the path, `Page Up` and `Page Down`
+  on, `T` leaves the camera where it is and takes it back, `G` flies the path, `Page Up` and `Page Down`
   pull the focus by hand.
 
 ![Three moves: a launch followed from 500 m off the pad; a capsule over the clouds burning away from a camera left drifting 120 m from it; a path round a rocket on the pad](img/camera-moves.jpg)

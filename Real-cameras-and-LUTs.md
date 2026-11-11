@@ -29,7 +29,7 @@ monitor shows with its LUT off.
 
 ## Real cameras
 
-**Camera** picks one of 39 real cameras. Its screen takes the viewfinder's place (with **Viewfinder** on), laid out, worded and
+**Camera** picks one of 46 real cameras. Its screen takes the viewfinder's place (with **Viewfinder** on), laid out, worded and
 coloured as its maker's own, looked up in the makers' manuals and simulators; and the lens sees as it does on that camera's
 sensor, by the width of the format it records (a 50 mm lens on an ALEXA 35 in 4.6K Open Gate sees what it sees on the real one).
 
@@ -44,10 +44,11 @@ sensor, by the width of the format it records (a 50 mm lens on an ALEXA 35 in 4.
 | Panasonic | VariCam 35, VariCam LT, AU-EVA1 | the status display: one line of small words across the top and one across the foot (23.98fps 180.0deg ISO800 A5600K+0.0 T2.8 ... ND:0.6), the spot's brightness in stops, a waveform |
 | Fujifilm | GFX100 II, X-H2S, X-H2, X-T5 | its movie screen: the movie mode and compression, the time, white balance, F-Log2 and view assist, an exposure scale, the timecode, and along the foot SS, F, ISO; a histogram |
 | Nikon | Z9, Z8, Z6III | its video screen: black strips over and under the picture (REC, the footage's length, the time left; the shutter speed, aperture, ISO, battery) and a red frame round the picture while recording |
+| Panasonic LUMIX | S5II, S5IIX, S9, S1II, S1IIE, S5, S1H (in V-Log at 640) | the S5II's video live view: a black strip over the picture (V-LOG and LUT, MOV, the resolution, its sampling, the frame rate, FULL or APS-C, the focus mode, the white balance) and one under it (the record dot, M, the shutter speed as its denominator, F, ±0, ISO, the two cards, the time left, the battery); the time code and time recorded at the lower left, a waveform |
 
 **Setting it as on the camera:** click a value on its screen and pick from the steps the camera itself offers: the frame
 rate (up to the camera's fastest), the shutter (an angle at the frame rate on cinema cameras, 172.8° at 24 frames a second
-being 1/50 s; a speed on Sony's FX cameras, Fujifilm's and Nikon's), the exposure index or ISO (from its own list), its own ND
+being 1/50 s; a speed on Sony's FX cameras, Fujifilm's, Nikon's and the LUMIX), the exposure index or ISO (from its own list), its own ND
 filters (named as it names them: 0.6 or Clear on an ARRI, 1/16 on an FX6, 2 stops on a Canon), the iris, the white balance and
 tint, the format, the monitoring LUT on or off, its exposure tool and focus peaking. A click elsewhere closes the list.
 Underneath they are Cinema Camera's own settings (the shutter, the film speed, the grey filter, the aperture), shown in the
